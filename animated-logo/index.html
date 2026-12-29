@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AddaLove animated logo</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Only for this demo page */
+    body { margin: 0; background: #000; }
+    .adl-scene { min-height: 100vh; min-height: 100svh; overflow: hidden; }
+  </style>
+</head>
+<body>
+
+  <!-- ======== ADDALOVE LOGO: copy from here. Change href to your home page. ======== -->
+  <div class="adl-scene">
+  <a class="adl" href="#" data-addalove-logo aria-label="AddaLove" draggable="false">
+    <span class="adl-stage" aria-hidden="true">
+      <span class="adl-shadow"></span>
+      <span class="adl-float"><span class="adl-beat"><span class="adl-pop" data-pop>
+        <span class="adl-tilt" data-tilt>
+          <!-- Neon glow -->
+          <span class="adl-plane" style="--z:-12">
+            <img class="adl-glow" src="assets/glow.webp" alt="" draggable="false">
+            <img class="adl-glow adl-glow--awake" src="assets/glow.webp" alt="" draggable="false">
+            <span class="adl-aura adl-aura--pink"></span>
+            <span class="adl-aura adl-aura--blue"></span>
+          </span>
+          <!-- Thickness, seen when the logo tilts -->
+          <span class="adl-plane" style="--z:-3.6">
+            <span class="adl-hop" data-hop="blue"><span class="adl-idle adl-idle--blue"><span class="adl-talk adl-talk--blue"><img class="adl-layer adl-layer--side" src="assets/body-blue.webp" alt="" draggable="false" style="--x:45.287;--y:40.642;--w:41.047" width="486" height="659"></span></span></span>
+            <span class="adl-hop" data-hop="pink"><span class="adl-idle adl-idle--pink"><span class="adl-talk adl-talk--pink"><img class="adl-layer adl-layer--side" src="assets/body-pink.webp" alt="" draggable="false" style="--x:13.446;--y:40.642;--w:53.209" width="630" height="663"></span></span></span>
+          </span>
+          <!-- Thickness, second step, and the outer arcs -->
+          <span class="adl-plane" style="--z:-1.8">
+            <span class="adl-hop" data-hop="blue"><span class="adl-idle adl-idle--blue"><span class="adl-talk adl-talk--blue"><img class="adl-layer adl-layer--side" src="assets/body-blue.webp" alt="" draggable="false" style="--x:45.287;--y:40.642;--w:41.047" width="486" height="659"><img class="adl-layer" src="assets/arc-blue.webp" alt="" draggable="false" style="--x:51.368;--y:33.547;--w:41.892" width="496" height="458"></span></span></span>
+            <span class="adl-hop" data-hop="pink"><span class="adl-idle adl-idle--pink"><span class="adl-talk adl-talk--pink"><img class="adl-layer adl-layer--side" src="assets/body-pink.webp" alt="" draggable="false" style="--x:13.446;--y:40.642;--w:53.209" width="630" height="663"><img class="adl-layer" src="assets/arc-pink.webp" alt="" draggable="false" style="--x:6.605;--y:33.547;--w:40.625" width="481" height="480"></span></span></span>
+          </span>
+          <!-- Blue character -->
+          <span class="adl-plane" style="--z:0">
+            <span class="adl-hop" data-hop="blue"><span class="adl-idle adl-idle--blue"><span class="adl-talk adl-talk--blue"><img class="adl-layer" src="assets/body-blue.webp" alt="" draggable="false" style="--x:45.287;--y:40.642;--w:41.047" width="486" height="659"></span></span></span>
+          </span>
+          <!-- Pink character -->
+          <span class="adl-plane" style="--z:1.2">
+            <span class="adl-hop" data-hop="pink"><span class="adl-idle adl-idle--pink"><span class="adl-talk adl-talk--pink"><img class="adl-layer" src="assets/body-pink.webp" alt="" draggable="false" style="--x:13.446;--y:40.642;--w:53.209" width="630" height="663"></span></span></span>
+          </span>
+          <!-- Light and energy, kept inside the heart -->
+          <span class="adl-plane" style="--z:1.8">
+            <span class="adl-inside"><i class="adl-pulse adl-pulse--pink"></i><i class="adl-pulse adl-pulse--blue"></i><i class="adl-meet"></i><i class="adl-shine"></i><i class="adl-gloss"></i></span>
+          </span>
+          <!-- Conversation dots -->
+          <span class="adl-plane" style="--z:3">
+            <span class="adl-hop" data-hop="pink"><span class="adl-idle adl-idle--pink"><span class="adl-talk adl-talk--pink"><i class="adl-dot" style="--x:25.57;--y:58.08;--w:4.223;--h:4.223;--n:0"></i><i class="adl-dot" style="--x:33.00;--y:58.08;--w:4.139;--h:4.223;--n:1"></i><i class="adl-dot" style="--x:40.43;--y:58.08;--w:4.139;--h:4.223;--n:2"></i></span></span></span>
+            <span class="adl-hop" data-hop="blue"><span class="adl-idle adl-idle--blue"><span class="adl-talk adl-talk--blue"><i class="adl-dot" style="--x:59.10;--y:58.08;--w:4.139;--h:4.223;--n:0"></i><i class="adl-dot" style="--x:66.44;--y:58.08;--w:4.139;--h:4.223;--n:1"></i><i class="adl-dot" style="--x:73.79;--y:58.08;--w:4.139;--h:4.223;--n:2"></i></span></span></span>
+          </span>
+          <!-- Heads -->
+          <span class="adl-plane" style="--z:4">
+            <span class="adl-hop" data-hop="pink"><span class="adl-idle adl-idle--pink"><span class="adl-talk adl-talk--pink"><img class="adl-layer" src="assets/head-pink.webp" alt="" draggable="false" style="--x:14.544;--y:15.557;--w:22.213" width="263" height="201"></span></span></span>
+            <span class="adl-hop" data-hop="blue"><span class="adl-idle adl-idle--blue"><span class="adl-talk adl-talk--blue"><img class="adl-layer" src="assets/head-blue.webp" alt="" draggable="false" style="--x:65.135;--y:15.389;--w:16.807" width="199" height="201"></span></span></span>
+          </span>
+          <!-- Light travelling between the two (filled by script.js) -->
+          <span class="adl-plane" style="--z:6">
+            <span class="adl-link" data-link></span>
+          </span>
+          <!-- Stars -->
+          <span class="adl-plane" style="--z:8">
+            <span class="adl-stars" data-stars><span class="adl-star adl-star--gold" style="--x:35.405;--y:3.395;--w:10.642;--h:11.064"><i class="adl-star__glow"></i><img src="assets/star-gold.webp" alt="" draggable="false"><i class="adl-twinkle"></i><i class="adl-twinkle"></i><i class="adl-twinkle"></i></span><span class="adl-star adl-star--pink" style="--x:54.24;--y:6.52;--w:9.291;--h:9.628"><i class="adl-star__glow"></i><img src="assets/star-pink.webp" alt="" draggable="false"><i class="adl-twinkle"></i><i class="adl-twinkle"></i><i class="adl-twinkle"></i></span><span class="adl-star adl-star--blue" style="--x:41.571;--y:14.628;--w:14.78;--h:15.456"><i class="adl-star__glow"></i><img src="assets/star-blue.webp" alt="" draggable="false"><i class="adl-twinkle"></i><i class="adl-twinkle"></i><i class="adl-twinkle"></i></span></span>
+          </span>
+        </span>
+      </span></span></span>
+      <span class="adl-burst" data-burst></span>
+    </span>
+  </a>
+  </div>
+  <!-- ======== ADDALOVE LOGO: end of the part to copy ======== -->
+
+  <script src="script.js" defer></script>
+</body>
+</html>
